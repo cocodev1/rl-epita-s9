@@ -1,0 +1,26 @@
+[
+ {
+  "iter": 0,
+  "selfplay_s": 210.5,
+  "train_s": 94.5,
+  "samples": 3286,
+  "loss_v": 0.0151,
+  "loss_p": 6.1749,
+  "p0_wins": 4,
+  "p1_wins": 0,
+  "draws": 96,
+  "mean_len": 32.9
+ },
+ {
+  "iter": 1,
+  "selfplay_s": 262.0,
+  "train_s": 122.6,
+  "samples": 7034,
+  "loss_v": 0.0287,
+  "loss_p": 3.1447,
+  "p0_wins": 5,
+  "p1_wins": 0,
+  "draws": 95,
+  "mean_len": 37.5
+ }
+]

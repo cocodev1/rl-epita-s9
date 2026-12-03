@@ -1,0 +1,12 @@
+{"iter": 0, "selfplay_s": 134.9, "train_s": 12.6, "samples": 4273, "loss_v": 0.0254, "loss_p": 5.8718, "p0_wins": 7, "p1_wins": 0, "draws": 93, "mean_len": 42.7, "corner": 1}
+{"iter": 1, "selfplay_s": 117.0, "train_s": 25.1, "samples": 8306, "loss_v": 0.0184, "loss_p": 2.9115, "p0_wins": 5, "p1_wins": 0, "draws": 95, "mean_len": 40.3, "corner": 1}
+{"iter": 2, "selfplay_s": 116.6, "train_s": 32.9, "samples": 12310, "loss_v": 0.0246, "loss_p": 2.5041, "p0_wins": 8, "p1_wins": 0, "draws": 92, "mean_len": 40.0, "corner": 1}
+{"iter": 3, "selfplay_s": 117.2, "train_s": 45.4, "samples": 16282, "loss_v": 0.0228, "loss_p": 2.3621, "p0_wins": 7, "p1_wins": 0, "draws": 93, "mean_len": 39.7, "corner": 2}
+{"iter": 4, "selfplay_s": 117.1, "train_s": 54.6, "samples": 20266, "loss_v": 0.0243, "loss_p": 2.2699, "p0_wins": 9, "p1_wins": 0, "draws": 91, "mean_len": 39.8, "corner": 2}
+{"iter": 5, "selfplay_s": 115.0, "train_s": 54.6, "samples": 19921, "loss_v": 0.0216, "loss_p": 2.167, "p0_wins": 4, "p1_wins": 0, "draws": 96, "mean_len": 39.3, "corner": 2}
+{"iter": 6, "selfplay_s": 117.1, "train_s": 53.0, "samples": 19916, "loss_v": 0.0256, "loss_p": 2.1082, "p0_wins": 7, "p1_wins": 0, "draws": 93, "mean_len": 40.3, "corner": 3}
+{"iter": 7, "selfplay_s": 127.8, "train_s": 57.0, "samples": 20150, "loss_v": 0.0289, "loss_p": 2.0692, "p0_wins": 11, "p1_wins": 0, "draws": 89, "mean_len": 42.4, "corner": 3}
+{"iter": 8, "selfplay_s": 111.3, "train_s": 58.0, "samples": 20044, "loss_v": 0.0358, "loss_p": 2.0384, "p0_wins": 16, "p1_wins": 0, "draws": 84, "mean_len": 38.7, "corner": 3}
+{"iter": 9, "selfplay_s": 126.5, "train_s": 58.9, "samples": 20458, "loss_v": 0.0387, "loss_p": 1.9965, "p0_wins": 13, "p1_wins": 0, "draws": 87, "mean_len": 44.0, "corner": 7}
+{"iter": 10, "selfplay_s": 119.0, "train_s": 55.0, "samples": 20579, "loss_v": 0.0445, "loss_p": 1.9612, "p0_wins": 13, "p1_wins": 0, "draws": 87, "mean_len": 40.5, "corner": 7}
+{"iter": 11, "selfplay_s": 117.2, "train_s": 59.6, "samples": 20664, "loss_v": 0.0483, "loss_p": 1.9286, "p0_wins": 12, "p1_wins": 0, "draws": 88, "mean_len": 41.1, "corner": 7}

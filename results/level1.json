@@ -1,0 +1,205 @@
+{
+ "vs_random": {
+  "1": {
+   "wins": 42,
+   "draws": 1,
+   "losses": 57,
+   "score": 0.425,
+   "mean_plies": 22.92
+  },
+  "5": {
+   "wins": 54,
+   "draws": 0,
+   "losses": 46,
+   "score": 0.54,
+   "mean_plies": 21.52
+  },
+  "10": {
+   "wins": 77,
+   "draws": 0,
+   "losses": 23,
+   "score": 0.77,
+   "mean_plies": 19.13
+  },
+  "25": {
+   "wins": 90,
+   "draws": 0,
+   "losses": 10,
+   "score": 0.9,
+   "mean_plies": 16.4
+  },
+  "50": {
+   "wins": 96,
+   "draws": 0,
+   "losses": 4,
+   "score": 0.96,
+   "mean_plies": 13.72
+  },
+  "100": {
+   "wins": 99,
+   "draws": 0,
+   "losses": 1,
+   "score": 0.99,
+   "mean_plies": 12.91
+  },
+  "400": {
+   "wins": 100,
+   "draws": 0,
+   "losses": 0,
+   "score": 1.0,
+   "mean_plies": 10.82
+  }
+ },
+ "sims": {
+  "25": {
+   "wins": 3,
+   "draws": 0,
+   "losses": 97,
+   "score": 0.03,
+   "mean_plies": 14.59
+  },
+  "50": {
+   "wins": 13,
+   "draws": 1,
+   "losses": 86,
+   "score": 0.135,
+   "mean_plies": 17.34
+  },
+  "100": {
+   "wins": 23,
+   "draws": 3,
+   "losses": 74,
+   "score": 0.245,
+   "mean_plies": 22.7
+  },
+  "200": {
+   "wins": 48,
+   "draws": 4,
+   "losses": 48,
+   "score": 0.5,
+   "mean_plies": 25.21
+  },
+  "400": {
+   "wins": 62,
+   "draws": 4,
+   "losses": 34,
+   "score": 0.64,
+   "mean_plies": 27.16
+  },
+  "800": {
+   "wins": 78,
+   "draws": 4,
+   "losses": 18,
+   "score": 0.8,
+   "mean_plies": 27.0
+  },
+  "1600": {
+   "wins": 88,
+   "draws": 1,
+   "losses": 11,
+   "score": 0.885,
+   "mean_plies": 24.28
+  },
+  "3200": {
+   "wins": 92,
+   "draws": 4,
+   "losses": 4,
+   "score": 0.94,
+   "mean_plies": 24.33
+  }
+ },
+ "c": {
+  "0.0": {
+   "wins": 4,
+   "draws": 1,
+   "losses": 95,
+   "score": 0.045,
+   "mean_plies": 16.56
+  },
+  "0.25": {
+   "wins": 31,
+   "draws": 6,
+   "losses": 63,
+   "score": 0.34,
+   "mean_plies": 30.09
+  },
+  "0.5": {
+   "wins": 58,
+   "draws": 7,
+   "losses": 35,
+   "score": 0.615,
+   "mean_plies": 31.41
+  },
+  "1.0": {
+   "wins": 51,
+   "draws": 5,
+   "losses": 44,
+   "score": 0.535,
+   "mean_plies": 30.3
+  },
+  "1.41": {
+   "wins": 43,
+   "draws": 5,
+   "losses": 52,
+   "score": 0.455,
+   "mean_plies": 29.18
+  },
+  "2.0": {
+   "wins": 50,
+   "draws": 5,
+   "losses": 45,
+   "score": 0.525,
+   "mean_plies": 30.11
+  },
+  "3.0": {
+   "wins": 39,
+   "draws": 2,
+   "losses": 59,
+   "score": 0.4,
+   "mean_plies": 29.06
+  },
+  "5.0": {
+   "wins": 38,
+   "draws": 3,
+   "losses": 59,
+   "score": 0.395,
+   "mean_plies": 27.42
+  }
+ },
+ "heuristic": {
+  "100": {
+   "wins": 71,
+   "draws": 3,
+   "losses": 26,
+   "score": 0.725,
+   "mean_plies": 20.8
+  },
+  "400": {
+   "wins": 68,
+   "draws": 2,
+   "losses": 30,
+   "score": 0.69,
+   "mean_plies": 28.67
+  },
+  "1600": {
+   "wins": 76,
+   "draws": 5,
+   "losses": 19,
+   "score": 0.785,
+   "mean_plies": 31.84
+  }
+ },
+ "first_player": {
+  "wins": 44,
+  "draws": 5,
+  "losses": 51,
+  "score": 0.465,
+  "mean_plies": 32.46
+ },
+ "time_per_move_s": {
+  "100": 0.007697153091430664,
+  "400": 0.01730828285217285,
+  "1600": 0.06959686279296876,
+  "3200": 0.17525873184204102
+ }
+}

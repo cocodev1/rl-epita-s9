@@ -1,0 +1,93 @@
+{
+ "final": "checkpoints/chess-kqk/iter_012.pt",
+ "random": {
+  "mate_rate": 0.0,
+  "wins": 0,
+  "draws": 60,
+  "losses": 0,
+  "mean_plies": 29.25
+ },
+ "mcts": {
+  "50": {
+   "mate_rate": 0.0,
+   "wins": 0,
+   "draws": 60,
+   "losses": 0,
+   "mean_plies": 33.28333333333333
+  },
+  "200": {
+   "mate_rate": 0.15,
+   "wins": 9,
+   "draws": 51,
+   "losses": 0,
+   "mean_plies": 33.5
+  },
+  "800": {
+   "mate_rate": 0.5666666666666667,
+   "wins": 34,
+   "draws": 26,
+   "losses": 0,
+   "mean_plies": 25.3
+  }
+ },
+ "curve": {
+  "0": {
+   "mate_rate": 0.016666666666666666,
+   "wins": 1,
+   "draws": 59,
+   "losses": 0,
+   "mean_plies": 43.13333333333333
+  },
+  "3": {
+   "mate_rate": 0.016666666666666666,
+   "wins": 1,
+   "draws": 59,
+   "losses": 0,
+   "mean_plies": 43.333333333333336
+  },
+  "6": {
+   "mate_rate": 0.25,
+   "wins": 15,
+   "draws": 45,
+   "losses": 0,
+   "mean_plies": 36.96666666666667
+  },
+  "9": {
+   "mate_rate": 0.25,
+   "wins": 15,
+   "draws": 45,
+   "losses": 0,
+   "mean_plies": 37.88333333333333
+  },
+  "12": {
+   "mate_rate": 0.35,
+   "wins": 21,
+   "draws": 39,
+   "losses": 0,
+   "mean_plies": 36.233333333333334
+  }
+ },
+ "az_final": {
+  "0": {
+   "mate_rate": 0.11666666666666667,
+   "wins": 7,
+   "draws": 53,
+   "losses": 0,
+   "mean_plies": 37.85
+  },
+  "50": {
+   "mate_rate": 0.35,
+   "wins": 21,
+   "draws": 39,
+   "losses": 0,
+   "mean_plies": 36.233333333333334
+  },
+  "200": {
+   "mate_rate": 0.5,
+   "wins": 30,
+   "draws": 30,
+   "losses": 0,
+   "mean_plies": 34.7
+  }
+ }
+}

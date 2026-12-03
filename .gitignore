@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+
+# Checkpoints : on ne garde que le dernier de chaque run (les log.json restent suivis)
+checkpoints/**/iter_*.pt
+!checkpoints/connect4/iter_025.pt
+!checkpoints/chess-kqk/iter_012.pt
+!checkpoints/chess-kqk-nocurriculum/iter_002.pt

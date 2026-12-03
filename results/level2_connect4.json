@@ -1,0 +1,135 @@
+{
+ "final": "checkpoints/connect4/iter_025.pt",
+ "curve": {
+  "0": {
+   "az80_vs_mcts400": {
+    "wins": 1,
+    "draws": 0,
+    "losses": 49,
+    "score": 0.02
+   },
+   "policy_vs_mcts100": {
+    "wins": 8,
+    "draws": 0,
+    "losses": 42,
+    "score": 0.16
+   }
+  },
+  "5": {
+   "az80_vs_mcts400": {
+    "wins": 21,
+    "draws": 3,
+    "losses": 26,
+    "score": 0.45
+   },
+   "policy_vs_mcts100": {
+    "wins": 14,
+    "draws": 2,
+    "losses": 34,
+    "score": 0.3
+   }
+  },
+  "10": {
+   "az80_vs_mcts400": {
+    "wins": 19,
+    "draws": 1,
+    "losses": 30,
+    "score": 0.39
+   },
+   "policy_vs_mcts100": {
+    "wins": 16,
+    "draws": 1,
+    "losses": 33,
+    "score": 0.33
+   }
+  },
+  "15": {
+   "az80_vs_mcts400": {
+    "wins": 26,
+    "draws": 2,
+    "losses": 22,
+    "score": 0.54
+   },
+   "policy_vs_mcts100": {
+    "wins": 25,
+    "draws": 1,
+    "losses": 24,
+    "score": 0.51
+   }
+  },
+  "20": {
+   "az80_vs_mcts400": {
+    "wins": 28,
+    "draws": 4,
+    "losses": 18,
+    "score": 0.6
+   },
+   "policy_vs_mcts100": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26,
+    "score": 0.48
+   }
+  },
+  "25": {
+   "az80_vs_mcts400": {
+    "wins": 33,
+    "draws": 1,
+    "losses": 16,
+    "score": 0.67
+   },
+   "policy_vs_mcts100": {
+    "wins": 25,
+    "draws": 1,
+    "losses": 24,
+    "score": 0.51
+   }
+  }
+ },
+ "equal_sims": {
+  "25": {
+   "wins": 46,
+   "draws": 1,
+   "losses": 3,
+   "score": 0.93
+  },
+  "100": {
+   "wins": 44,
+   "draws": 2,
+   "losses": 4,
+   "score": 0.9
+  },
+  "400": {
+   "wins": 37,
+   "draws": 2,
+   "losses": 11,
+   "score": 0.76
+  }
+ },
+ "az100_vs_mcts": {
+  "400": {
+   "wins": 33,
+   "draws": 2,
+   "losses": 15,
+   "score": 0.68
+  },
+  "1600": {
+   "wins": 15,
+   "draws": 3,
+   "losses": 32,
+   "score": 0.33
+  },
+  "6400": {
+   "wins": 17,
+   "draws": 0,
+   "losses": 33,
+   "score": 0.34
+  }
+ },
+ "policy_vs_random": {
+  "wins": 98,
+  "draws": 0,
+  "losses": 2,
+  "score": 0.98
+ }
+}
